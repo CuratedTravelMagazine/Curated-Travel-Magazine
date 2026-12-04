@@ -1,0 +1,11 @@
+---
+layout: post
+title: "SeaTac’s Global Dining District Wins International Design Award for Celebrating Cultural Diversity"
+date: 2026-12-03
+image: /assets/images/blog/SEATACSGLOBALDININGDISTRICTWINSINTERNATIONALDESIGNAWARDFORCELEBRATINGCULTURALDIVERSITY.jpg
+featured_image: /assets/images/blog/SEATACSGLOBALDININGDISTRICTWINSINTERNATIONALDESIGNAWARDFORCELEBRATINGCULTURALDIVERSITY.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/a26ab982-23d9-4535-a35e-7a0945557b21_600x400.jpeg"/></figure><p>SeaTac’s Global Dining District has earned Best Use of Design honors at the 2026 City Nation Place Awards, recognizing a destination initiative that brings greater visibility to the independent restaurants, cafés and markets shaping the Seattle Southside food scene. Developed by Explore Seattle Southside and the City of SeaTac, the district connects 30 independent businesses along a four-mile stretch of International Boulevard and Military Road, using a shared visual identity, searchable guide and map to help visitors discover its multicultural culinary offerings. From Somali-style chicken at Zain Restaurant &amp; Bakery Café to Peruvian lomo saltado at San Fernando Peruvian Chicken and horchata milkshakes at Latino Café, the district offers an introduction to the cultures represented in this corner of Washington, just minutes from Seattle-Tacoma International Airport. The award was announced at the City Nation Place global conference in London on November 5, 2026.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Courtesy of Explore Seattle Southside.</figcaption></figure><p><strong>The Curated Take</strong></p><p>For travelers, some of the most rewarding culinary discoveries happen beyond a destination’s familiar dining districts. SeaTac’s initiative demonstrates how thoughtful place branding can make independently owned businesses and underrepresented communities more visible, turning a neighborhood into a compelling reason to explore. For visitors arriving at or departing from SEA Airport, the Global Dining District also offers an opportunity to experience the region’s cultural diversity through its food, rather than simply passing through.</p>

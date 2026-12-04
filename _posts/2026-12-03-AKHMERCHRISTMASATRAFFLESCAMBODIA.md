@@ -1,0 +1,11 @@
+---
+layout: post
+title: "A Khmer Christmas at Raffles Cambodia"
+date: 2026-12-03
+image: /assets/images/blog/AKHMERCHRISTMASATRAFFLESCAMBODIA.jpg
+featured_image: /assets/images/blog/AKHMERCHRISTMASATRAFFLESCAMBODIA.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/2dcb028b-02d8-42f6-9831-cf78348a78f6_2041x1361.jpeg"/></figure><p>In Cambodia, the festive season takes on a distinctive character at two of the country’s most storied hotels, Raffles Hotel Le Royal in Phnom Penh and Raffles Grand Hotel d’Angkor in Siem Reap. Both properties are welcoming the holidays with celebrations that bring together classic seasonal traditions, Khmer hospitality and a sense of place. In Phnom Penh, the programme ranges from a Christmas market and gemstone-inspired afternoon tea to festive dining, floral workshops and an exhibition exploring Cambodia’s cultural heritage. The hotel’s historic Writers Bar also hosts conversations with journalist and author Elizabeth Becker, adding a literary dimension to the season.</p><p>At Raffles Grand Hotel d’Angkor, the celebrations begin with a community Christmas tree lighting ceremony supporting Kantha Bopha Children’s Hospital. Festive afternoon tea, seasonal cocktails and gingerbread workshops lead into Christmas dining inspired by Cambodian heritage and ingredients. The year concludes with a poolside New Year’s Eve celebration featuring live music, traditional Meddha drummers, Phare Circus performances and fireworks beneath the Siem Reap sky. Across both properties, the festivities offer travelers an opportunity to experience Cambodia through its hospitality, cuisine and cultural traditions while marking the holidays in an elegant setting.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/></figure><p><strong>The Curated Take:</strong> A festive stay in Cambodia offers a different perspective on the holiday season, where familiar Christmas rituals meet the warmth and cultural richness of Southeast Asia. At Raffles, the combination of historic surroundings, Khmer-inspired experiences and community traditions makes the celebrations as much about discovering a destination as enjoying the season.</p><p><em>Photo courtesy of Raffles Hotels &amp; Resorts.</em></p>
