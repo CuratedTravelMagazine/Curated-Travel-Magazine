@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Christmas on Bali’s Clifftops: Umana Bali Brings Festive Dining and Island Traditions to Ungasan"
+date: 2026-12-04
+image: /assets/images/blog/CHRISTMASONBALISCLIFFTOPSUMANABALIBRINGSFESTIVEDININGANDISLANDTRADITIONSTOUNGASAN.jpg
+featured_image: /assets/images/blog/CHRISTMASONBALISCLIFFTOPSUMANABALIBRINGSFESTIVEDININGANDISLANDTRADITIONSTOUNGASAN.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/b9f05039-b392-4e05-8270-dff033bfc3a3_600x900.png"/></figure><p>Set above the Indian Ocean and along the shores of Melasti Beach, Umana Bali, LXR Hotels &amp; Resorts, is welcoming the festive season with <em>In the Spirit of Bali</em>, a programme of Christmas and New Year celebrations running from December 3, 2026, through January 8, 2027. Balinese craftsmanship and traditions shape the season, beginning with a Christmas tree lighting inspired by the ocean and created in collaboration with Komang Tri Jewelry. Festive highlights include a Mediterranean Christmas brunch at Oliverra, an Indonesian rijsttafel at Commune, beachfront celebrations at Uma Beach House and a New Year’s Eve countdown with fireworks. Guests can also enjoy private villa dining, sunset cocktails, restorative spa rituals and family activities at Anjali Kids Club, where children can explore Balinese music, language and crafts. The programme offers a range of ways to celebrate, from lively gatherings overlooking the ocean to quieter moments shaped by the island’s culture.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Courtesy of Umana Bali, LXR Hotels &amp; Resorts.</figcaption></figure><p><strong>The Curated Take</strong></p><p>Bali’s appeal during the festive season lies in the opportunity to exchange winter traditions for a celebration shaped by the island itself. At Umana Bali, the programme moves between clifftop dining, beachfront gatherings and private villa experiences, while local craftsmanship, Indonesian cuisine and cultural activities give the season a stronger sense of place. For travelers seeking a warm-weather Christmas or New Year escape, it offers more than a change of scenery: an opportunity to make the destination part of the celebration.</p>
