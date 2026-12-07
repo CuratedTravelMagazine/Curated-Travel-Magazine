@@ -1,0 +1,11 @@
+---
+layout: post
+title: "A Little Longer in the Wild: Beckons Invites Travelers to Stay Longer Across Australia, New Zealand and Chile"
+date: 2026-12-06
+image: /assets/images/blog/ALITTLELONGERINTHEWILDBECKONSINVITESTRAVELERSTOSTAYLONGERACROSSAUSTRALIANEWZEALANDANDCHILE.jpg
+featured_image: /assets/images/blog/ALITTLELONGERINTHEWILDBECKONSINVITESTRAVELERSTOSTAYLONGERACROSSAUSTRALIANEWZEALANDANDCHILE.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/c825f437-1f06-489a-9821-875053760b91_600x400.jpeg"/></figure><p>From the rugged coastline of Kangaroo Island to the vast landscapes of Patagonia, some journeys deserve more than a few nights. Beckons is making the case for a slower pace in 2027 with its “One More Day” offer, adding a complimentary night at six of its luxury lodges across Australia, New Zealand and Chile. The collection spans Southern Ocean Lodge on Kangaroo Island, The Louise in South Australia’s Barossa Valley, Silky Oaks Lodge in the Daintree Rainforest, Huka Lodge in New Zealand’s Taupō region, Tierra Atacama and Tierra Patagonia. Available for eligible stays from May through September 2027, the offer gives guests more time to experience each destination, whether watching southern right whales pass Kangaroo Island, meeting Barossa winemakers, exploring the Great Barrier Reef and ancient rainforest, fly-fishing on the Waikato River or setting out across the Atacama and Patagonian wilderness.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Courtesy of Beckons.</figcaption></figure><p><strong>The Curated Take</strong></p><p>The Southern Hemisphere’s cooler months offer a different perspective on these destinations, from migrating whales and dramatic coastal weather to quieter vineyards, clear desert skies and the changing light across Patagonia. Rather than treating an extra night as simply a hotel benefit, Beckons positions it as an opportunity to experience more of the landscape and its rhythms. For travelers making the long journey to these remote corners of the world, that additional time can be the difference between visiting a destination and truly settling into it.</p>
