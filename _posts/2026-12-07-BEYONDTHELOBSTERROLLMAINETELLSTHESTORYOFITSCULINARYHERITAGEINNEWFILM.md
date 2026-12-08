@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Beyond the Lobster Roll: Maine Tells the Story of Its Culinary Heritage in New Film"
+date: 2026-12-07
+image: /assets/images/blog/BEYONDTHELOBSTERROLLMAINETELLSTHESTORYOFITSCULINARYHERITAGEINNEWFILM.jpg
+featured_image: /assets/images/blog/BEYONDTHELOBSTERROLLMAINETELLSTHESTORYOFITSCULINARYHERITAGEINNEWFILM.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/b597df9a-fcd9-4fb4-be87-8ed0ffd0dca8_600x400.png"/></figure><p>Maine is inviting travelers to discover its culinary identity through <em>The Bountiful Plate</em>, a new cinematic short film from the Maine Office of Tourism that explores the people, traditions and landscapes shaping the state’s food culture. Organized into five chapters, the film moves from the harvesters and growers behind Maine’s oysters, produce and goat milk to the makers transforming local ingredients into cider, baked goods and preserves. It also explores wood-fired cooking, farm-to-table dining and culinary traditions rooted in family heritage and the working landscape. Featured destinations and makers include Mere Point Oysters in Brunswick, Absolem Cider Company in Winthrop, The Lost Fire in Kennebunkport, Primo in Rockland and ZU Bakery in Portland. The film is part of Maine’s broader Bountiful culinary tourism initiative, which highlights experiences ranging from oyster farm excursions and lobster boat outings to farm visits, garden suppers and seasonal dining.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Courtesy of the Maine Office of Tourism.</figcaption></figure><p><strong>The Curated Take</strong></p><p>Maine’s culinary appeal extends well beyond its celebrated seafood. Its food culture reflects the relationship between the Atlantic coastline, working farms, independent makers and generations of local knowledge. By placing the people behind the plate at the center of the story, <em>The Bountiful Plate</em> offers travelers a more meaningful way to explore the state, connecting meals with the landscapes, craftsmanship and traditions that give Maine its distinctive sense of place.</p>
