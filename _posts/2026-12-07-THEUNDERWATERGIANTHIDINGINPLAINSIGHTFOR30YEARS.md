@@ -1,0 +1,11 @@
+---
+layout: post
+title: "The Underwater Giant Hiding in Plain Sight for 30 Years"
+date: 2026-12-07
+image: /assets/images/blog/THEUNDERWATERGIANTHIDINGINPLAINSIGHTFOR30YEARS.jpg
+featured_image: /assets/images/blog/THEUNDERWATERGIANTHIDINGINPLAINSIGHTFOR30YEARS.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/1cfd995c-3605-4531-9bcc-f2146d24bcb3_600x400.jpeg"/></figure><p>For more than three decades, a remarkable coral formation has remained largely hidden beneath the waters of Australia’s remote Cocos (Keeling) Islands. Now, researchers have mapped its extraordinary scale: a 1.56-kilometre stretch of rose coral (<em>Pachyseris</em>) along the outer reef, covering approximately 56,940 square metres. First noticed by local dive operator Dieter Gerhard more than 30 years ago, the formation’s full dimensions only became clear when a research team led by Dr. JP Hobbs of Adelaide University, alongside scientists from Queensland Museum and James Cook University, undertook detailed mapping. Located between 14 and 65 metres below the surface, the coral took 12 dives to document in its entirety. Scientists are now investigating an even more intriguing question: whether this underwater giant is one enormous living organism or multiple colonies that have fused together over time. Genetic testing is underway, as researchers continue to study the marine biodiversity of the Cocos (Keeling) Islands Marine Park.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Courtesy of Justin Gilligan</figcaption></figure><p><strong>The Curated Take</strong></p><p>The discovery offers a striking reminder of how much remains unexplored beneath the ocean’s surface, even in destinations known to divers for generations. For the Cocos (Keeling) Islands, it brings new attention to the extraordinary marine ecosystems of this remote Indian Ocean territory, while reinforcing the importance of continued research and conservation. For divers, the story adds another layer of wonder to an underwater landscape whose most remarkable features may still be waiting to be understood.</p>
