@@ -2,8 +2,8 @@
 layout: post
 title: "NH Collection Chooses Sydney for Its Australian Debut"
 date: 2026-11-29
-image: /assets/images/blog/NHCOLLECTIONCHOOSESSYDNEYFORITSAUSTRALIANDEBUT.jpg
-featured_image: /assets/images/blog/NHCOLLECTIONCHOOSESSYDNEYFORITSAUSTRALIANDEBUT.jpg
+image: https://substack-post-media.s3.amazonaws.com/public/images/38c9e688-dbee-4f58-a3b1-0dd64b785f34_663x850.jpeg
+featured_image: https://substack-post-media.s3.amazonaws.com/public/images/38c9e688-dbee-4f58-a3b1-0dd64b785f34_663x850.jpeg
 ---
 
 
