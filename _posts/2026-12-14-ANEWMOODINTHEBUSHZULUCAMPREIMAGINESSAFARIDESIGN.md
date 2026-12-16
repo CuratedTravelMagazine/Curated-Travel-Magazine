@@ -1,0 +1,11 @@
+---
+layout: post
+title: "A New Mood in the Bush: Zulu Camp Reimagines Safari Design"
+date: 2026-12-14
+image: /assets/images/blog/ANEWMOODINTHEBUSHZULUCAMPREIMAGINESSAFARIDESIGN.jpg
+featured_image: /assets/images/blog/ANEWMOODINTHEBUSHZULUCAMPREIMAGINESSAFARIDESIGN.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/c1d2720d-c662-4f84-9aec-005f2ab7501e_2880x3600.jpeg"/></figure><p>Safari design is moving beyond a familiar vocabulary of canvas, timber and traditional lodge styling, with a growing emphasis on interiors that reflect the character and culture of their surroundings. At Shambala Private Game Reserve in South Africa, the redesigned Zulu Camp offers a compelling example of this evolution. Working with Foxe Browne Design, the property is introducing a more atmospheric interpretation of bush luxury, layering amber tones, darker textures and warm, intimate lighting into spaces that remain closely connected to the landscape.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/8d0b2536-4204-4b0e-9218-7f58103c88ae_5184x3456.jpeg"/></figure><p>Eight new chalets overlook Douw Steyn Dam, the largest man-made dam in South Africa, with indoor and outdoor living areas designed to make the surrounding environment part of the stay. Shared spaces have also been reimagined. A double-volume building now brings together a bar, dining area, library and games room, while artwork by local artists introduces references to Zulu heritage throughout the lodge. Natural materials, layered finishes and a more considered use of light create an atmosphere that feels both contemporary and rooted in place.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/></figure><p><strong>The Curated Take:</strong> The new Zulu Camp reflects a broader shift in luxury safari hospitality, where design is becoming a more thoughtful expression of the destination rather than a backdrop to the wildlife experience. By bringing local artistic voices into the interiors and drawing on the surrounding landscape, Shambala offers a fresh interpretation of the South African bush retreat.</p><p><em>Images courtesy of Shambala Private Game Reserve.</em></p>

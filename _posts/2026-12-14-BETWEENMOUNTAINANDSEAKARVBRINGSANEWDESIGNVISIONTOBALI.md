@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Between Mountain and Sea: KARV Brings a New Design Vision to Bali"
+date: 2026-12-14
+image: /assets/images/blog/BETWEENMOUNTAINANDSEAKARVBRINGSANEWDESIGNVISIONTOBALI.jpg
+featured_image: /assets/images/blog/BETWEENMOUNTAINANDSEAKARVBRINGSANEWDESIGNVISIONTOBALI.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/193ddda8-b3c5-443c-8a72-48c614a6e9c4_5152x7728.jpeg"/></figure><p>Set high above Jimbaran Bay, KARV, a Luxury Collection Resort &amp; Spa, is scheduled to open in March 2027, bringing a new design-led retreat to Bali’s southern coast. Conceived by Yabu Pushelberg and Duta Cermat Mandiri, the resort takes inspiration from Kaja-Kelod, the Balinese principle that connects the sacred mountain interior with the sea. That relationship informs a palette of volcanic stone, warm timber and hand-finished plaster, alongside Indonesian artwork curated by Bali art consultant Wiyu Wahono. The property will feature 39 studios and suites and 25 private pool villas, each with views across the bay and personalized butler service.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/></figure><p>The landscape also informs the resort’s approach to relaxation. At the cliffside SKP Wellness &amp; Spa, guests will find hydrotherapy facilities, a cave pool and treatments incorporating Balinese botanical products from Sensatia. A 125-foot infinity pool takes in the coastal panorama, while The Makers, a dedicated children’s club, will introduce younger guests to Balinese-inspired crafts. With its combination of contemporary design, local artistic influences and a strong sense of geography, KARV is poised to offer a fresh perspective on luxury hospitality in Jimbaran.</p><p><strong>The Curated Take:</strong> KARV’s most compelling feature is its interpretation of Bali’s relationship between mountain and sea. Rather than relying on familiar tropical-resort cues, the design draws on a distinctly Balinese worldview, giving the property a strong sense of place above one of the island’s most recognizable bays.<br/><br/><em>Images courtesy of KARV, a Luxury Collection Resort &amp; Spa.</em></p>
