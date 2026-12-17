@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Delfin I: An Intimate Luxury Amazon River Cruise for Two in Peru"
+date: 2026-12-17
+image: /assets/images/blog/DELFINIANINTIMATELUXURYAMAZONRIVERCRUISEFORTWOINPERU.jpg
+featured_image: /assets/images/blog/DELFINIANINTIMATELUXURYAMAZONRIVERCRUISEFORTWOINPERU.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/ace56a91-194b-42aa-a1eb-a99518de507d_5028x3352.jpeg"/></figure><p>For couples seeking romance beyond the traditional beach resort, Delfin I offers an intimate journey into Peru’s Amazon rainforest. With just four suites, the luxury river vessel provides a highly personalized way to explore the waterways and wildlife of the Pacaya Samiria National Reserve, one of the world’s largest protected flooded forests. Three- and four-night itineraries combine guided rainforest excursions with the comforts of a boutique luxury cruise.</p><p>Days may include kayaking along jungle waterways, searching for wildlife with experienced naturalist guides, hiking through the rainforest, or swimming near pink river dolphins. Evenings bring guests back aboard for locally inspired Peruvian cuisine, wine, and conversation as the Amazon landscape unfolds beyond the windows. Created from founders Aldo Macchiavello and Lissy Urteaga’s shared passion for the region, Delfin Amazon Cruises offers an experience that balances exploration, comfort, and an unusually intimate connection with the natural world.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Delfin Amazon Cruises</figcaption></figure><p><strong>The Curated Take</strong></p><p>There’s something particularly appealing about discovering a destination as extraordinary as the Amazon with someone you love. Delfin I’s four-suite configuration makes this less about cruising and more about sharing an expedition, with just enough luxury to make the wilderness feel accessible without diminishing its wonder. For adventurous couples celebrating a honeymoon, anniversary, or milestone occasion, Peru’s Amazon offers memories that extend well beyond the voyage itself.</p>
