@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Beyond the Mediterranean: Discover Europe's Lesser-Known Coastline"
+date: 2026-12-19
+image: /assets/images/blog/BEYONDTHEMEDITERRANEANDISCOVEREUROPESLESSERKNOWNCOASTLINE.jpg
+featured_image: /assets/images/blog/BEYONDTHEMEDITERRANEANDISCOVEREUROPESLESSERKNOWNCOASTLINE.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/c8828f63-9a79-4c34-950a-85d23b8913ee_5365x3577.jpeg"/></figure><p>Lithuania’s Baltic coastline is becoming more accessible with Finnair’s announcement of a new route connecting Helsinki to Palanga, a seaside destination known for its beaches, cultural attractions, and coastal heritage. Beginning April 1, 2027, the airline will operate three weekly flights on Mondays, Thursdays, and Saturdays, introducing international travelers to a lesser-explored corner of the Baltic region. The new service also provides convenient access to nearby Klaipėda, Lithuania’s historic port city, while connecting the region to Finnair’s wider network across Europe, North America, and Asia.</p><p>The addition is part of Finnair’s broader summer 2027 expansion, which includes increased service to Trondheim, Norway, and Riga, Latvia, alongside extended operating seasons for North American routes serving Chicago, Seattle, and Toronto. For travelers departing from the United States, Finnair’s Helsinki hub offers connections from New York, Dallas, and Los Angeles, creating new opportunities to explore Lithuania’s Baltic coast as part of a wider Northern European itinerary.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Finnair</figcaption></figure><h3>The Curated Take</h3><p>While Europe’s Mediterranean beaches attract much of the attention, the Baltic coastline offers a different kind of summer escape, one shaped by coastal landscapes, regional history, and a more relaxed pace of travel. Palanga’s appeal lies in its relative obscurity among international travelers, making it an intriguing addition to a Northern European journey. With improved access through Helsinki, Lithuania’s seaside towns may finally find their way onto the itineraries of travelers looking beyond Europe’s familiar summer destinations.</p>

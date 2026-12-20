@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Say “I Do” Over the Water in Key West, Florida"
+date: 2026-12-19
+image: /assets/images/blog/SAYIDOOVERTHEWATERINKEYWESTFLORIDA.jpg
+featured_image: /assets/images/blog/SAYIDOOVERTHEWATERINKEYWESTFLORIDA.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/26b41b70-f9be-432c-acdb-820526bd1082_5645x3763.jpeg"/></figure><p>Just steps from the lively energy of Duval Street, Hyatt Centric Key West Resort &amp; Spa offers a waterfront setting for couples dreaming of a destination wedding in the Florida Keys. The resort’s outdoor dock transforms into a romantic ceremony venue, where couples can exchange vows surrounded by turquoise waters and the relaxed charm of Old Florida. Accommodating up to 80 guests, the 960-square-foot space offers an intimate alternative to traditional ballroom weddings, with the Gulf providing a naturally beautiful backdrop.</p><p>Celebrations can continue in the resort’s Marquesa Room, an elegant reception venue accommodating up to 83 guests, with floor-to-ceiling windows and a wraparound balcony overlooking the water. Beyond the wedding festivities, couples can enjoy romantic touches through the resort’s Amour package, featuring Champagne, chocolate-covered strawberries, and rose petals. With its combination of waterfront views, tropical surroundings, and proximity to Key West’s historic attractions, the resort offers an appealing setting for destination weddings, honeymoons, and romantic getaways.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Hyatt Centric Key West Resort &amp; Spa</figcaption></figure><h3>The Curated Take</h3><p>There’s something wonderfully fitting about exchanging vows on a dock in Key West, where life has always revolved around the water. Rather than recreating a traditional wedding in a tropical setting, Hyatt Centric embraces the destination’s easygoing character, allowing the Gulf and the island’s unmistakable atmosphere to become part of the celebration. For couples who want a wedding that feels intimate, personal, and distinctly Floridian, it’s a refreshing alternative to the more formal destination wedding experience.</p>
