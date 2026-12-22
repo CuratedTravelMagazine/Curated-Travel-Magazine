@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Cashel Palace Celebrates Ireland’s Culinary Heritage with New Food Tours and Local Whiskey"
+date: 2026-12-21
+image: /assets/images/blog/CASHELPALACECELEBRATESIRELANDSCULINARYHERITAGEWITHNEWFOODTOURSANDLOCALWHISKEY.jpg
+featured_image: /assets/images/blog/CASHELPALACECELEBRATESIRELANDSCULINARYHERITAGEWITHNEWFOODTOURSANDLOCALWHISKEY.jpg
+---
+
+
+<figure></figure>
+<figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/142b31fc-c222-4731-9941-38b54001e3a3_4663x5829.jpeg"/></figure><p>At Cashel Palace in County Tipperary, Ireland, the connection between food and place extends far beyond the dining room. The five-star Relais &amp; Châteaux property has introduced <em>Land to Table: A Journey Worth Tasting</em>, a documentary exploring the farmers, producers, and landscapes behind its award-winning culinary program. Accompanying the film is a new Food Tour Program, inviting hotel guests and day visitors to meet local makers through guided tastings and firsthand encounters with Tipperary’s food traditions.</p><p>The initiative builds on the reputation of The Bishop’s Buttery, the hotel’s Michelin-starred restaurant led by Executive Chef Stephen Hayes. Guests can also reserve a five-course Chef’s Table experience with wine pairings in the property’s private cellar. Adding another dimension to its culinary offerings, Cashel Palace has introduced a limited-edition, three-year-old Irish pot still whiskey created in collaboration with Tipperary Boutique Distillery and Coolmore Farms, using barley grown near the historic Rock of Cashel.</p><figure><img alt="" src="https://substack-post-media.s3.amazonaws.com/public/images/0fa81f76-8bad-4f8c-b4ac-39ae46a44732_1200x500.jpeg"/><figcaption>Photo Credit: Cashel Palace</figcaption></figure><p><strong>The Curated Take</strong></p><p>What makes this particularly interesting is Cashel Palace’s decision to bring guests closer to the people responsible for what’s on their plates. Luxury culinary travel is increasingly about understanding the origins of a meal, not simply enjoying its presentation. By connecting Michelin-starred dining with working farms, local producers, and regional distilling traditions, Cashel Palace offers a richer introduction to Ireland’s evolving food culture.</p>
